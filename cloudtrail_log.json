@@ -1,0 +1,37 @@
+[
+    {
+        "eventVersion": "1.08",
+        "userIdentity": {
+            "type": "IAMUser",
+            "principalId": "AIDACK7SNDV89EXAMPLES",
+            "arn": "arn:aws:iam::123456789012:user/backup-svc",
+            "accountId": "123456789012",
+            "accessKeyId": "AKIAI44QH8DHBEXAMPLE"
+        },
+        "eventTime": "2023-10-27T14:20:00Z",
+        "eventSource": "iam.amazonaws.com",
+        "eventName": "CreateUser",
+        "awsRegion": "us-east-1",
+        "sourceIPAddress": "192.168.1.50",
+        "userAgent": "aws-cli/2.0.0 Python/3.8.5",
+        "requestParameters": {
+            "userName": "admin-temp"
+        },
+        "responseElements": {
+            "user": {
+                "userName": "admin-temp",
+                "arn": "arn:aws:iam::123456789012:user/admin-temp"
+            }
+        }
+    },
+    {
+        "eventTime": "2023-10-27T14:21:05Z",
+        "eventSource": "iam.amazonaws.com",
+        "eventName": "AttachUserPolicy",
+        "sourceIPAddress": "1.1.1.1",
+        "requestParameters": {
+            "userName": "admin-temp",
+            "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+        }
+    }
+]
